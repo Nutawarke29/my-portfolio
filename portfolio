@@ -1,0 +1,133 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Digital Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #0f172a;
+            color: #ffffff;
+        }
+        header {
+            background: #1e293b;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            color: #38bdf8;
+        }
+        section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #38bdf8;
+        }
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #1e293b;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Nutan Warke</h1>
+    <p>AR | MITAOE , Alandi</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+        Hello! My name is <strong>Nutan Warke</strong>, and I am a student of 
+        Information Technology at MIT Academy of Engineering (MITAOE).
+    </p>
+    <p>
+        I am passionate about technology and enjoy learning new skills in the field of IT. 
+        I have a growing interest in Artificial Intelligence (AI) and how it can be used 
+        to improve creativity, productivity, and problem-solving.
+    </p>
+    <p>
+        I like exploring new tools, working on creative projects, and building my knowledge 
+        in web development and modern technologies. I am always eager to learn and grow 
+        in the fast-changing world of technology.
+    </p>
+    </div>
+
+    <h2>Skills</h2>
+    <div class="card">
+        <ul>
+             <li>Basic Programming (C, C++, Python)</li>
+        <li>Web Development (HTML, CSS, JavaScript)</li>
+        <li>Database Management (MySQL)</li>
+        <li>Artificial Intelligence Basics</li>
+        <li>Problem Solving & Logical Thinking</li>
+        <li>Computer Networking Fundamentals</li>
+        <li>Data Structures Basics</li>
+        <li>MS Office (Word, Excel, PowerPoint)</li>
+        </ul>
+    </div>
+
+    <h2>Interests</h2>
+    <div class="card">
+        <ul>
+            <li>Artificial Intelligence & Machine Learning</li>
+        <li>Web Development</li>
+        <li>Learning New Technologies</li>
+        <li>Software Development</li>
+        <li>Problem Solving & Coding</li>
+        <li>Tech Innovations</li>
+        <li>UI/UX Design Basics</li>
+        </ul>
+    </div>
+
+    <h2>Goal</h2>
+    <div class="card">
+        <p>
+        My goal is to build a strong career in the field of Information Technology by 
+        continuously improving my technical and problem-solving skills.
+    </p>
+    <p>
+        I aim to gain knowledge in areas like web development and Artificial Intelligence, 
+        and apply these skills to create innovative and useful digital solutions.
+    </p>
+    <p>
+        In the future, I want to work in a reputed IT company and contribute to real-world 
+        projects while continuously learning and growing in my career.
+    </p>
+    </div>
+
+    <h2>Contact Me</h2>
+    <div class="card">
+        <p>Email: 
+            <a href="mailto:yourname@email.com">yashashriwarke5@email.com</a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 My Portfolio </p>
+</footer>
+
+</body>
+</html>
